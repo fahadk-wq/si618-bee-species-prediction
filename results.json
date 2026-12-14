@@ -1,0 +1,37 @@
+{
+  "validation": "Re-executed the original data, split, preprocessing, fitting and evaluation cells; no model logic was rewritten.",
+  "train_records": 2483,
+  "test_records": 282,
+  "models": [
+    {
+      "Model": "Most common species",
+      "Correct": 183,
+      "Accuracy": 0.648936170212766,
+      "Macro F1": 0.2623655913978495
+    },
+    {
+      "Model": "Logistic regression (month + region)",
+      "Correct": 180,
+      "Accuracy": 0.6382978723404256,
+      "Macro F1": 0.27985347985347986
+    },
+    {
+      "Model": "Random forest (month + region)",
+      "Correct": 182,
+      "Accuracy": 0.6453900709219859,
+      "Macro F1": 0.3272000451807599
+    },
+    {
+      "Model": "Random forest (month only)",
+      "Correct": 183,
+      "Accuracy": 0.648936170212766,
+      "Macro F1": 0.2623655913978495
+    },
+    {
+      "Model": "Random forest (month + region + temperature group)",
+      "Correct": 187,
+      "Accuracy": 0.6631205673758865,
+      "Macro F1": 0.40417153277193846
+    }
+  ]
+}
